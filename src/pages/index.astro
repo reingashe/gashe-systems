@@ -6,54 +6,133 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gashe Systems & Logistics | gashe.tech</title>
+    <title>Gashe Systems & Logistics | Symbiotic Infrastructure</title>
     <style>
+      :root {
+        --bg-color: #0f172a; /* Deep slate */
+        --text-main: #f8fafc; /* Crisp off-white */
+        --text-muted: #94a3b8; /* Muted gray for secondary info */
+        --accent: #10b981; /* Emerald/Bio-green */
+        --card-bg: #1e293b; /* Slightly lighter slate for depth */
+      }
+      
       body { 
-        font-family: monospace; 
-        background-color: #0a0a0a; 
-        color: #00ff00; 
-        line-height: 1.6;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background-color: var(--bg-color); 
+        color: var(--text-main); 
+        line-height: 1.7;
         margin: 0; 
         padding: 2rem; 
       }
-      h1, h2, h3 { color: #f4f4f4; }
-      .container { max-width: 800px; margin: 0 auto; }
-      .project-card { 
-        border: 1px solid #333; 
-        padding: 1.5rem; 
-        margin-bottom: 1.5rem;
-        background: #111;
+      
+      .container { max-width: 900px; margin: 0 auto; }
+      
+      header {
+        margin-bottom: 4rem; 
+        border-bottom: 2px solid var(--accent); 
+        padding-bottom: 2rem;
       }
-      a { color: #00ff00; text-decoration: none; border-bottom: 1px solid #00ff00; }
-      a:hover { background: #00ff00; color: #000; }
+      
+      h1 { 
+        font-size: 2.5rem; 
+        margin-bottom: 0.5rem; 
+        letter-spacing: -0.5px;
+      }
+      
+      .mission-statement {
+        font-size: 1.15rem;
+        color: var(--text-muted);
+        max-width: 800px;
+      }
+
+      .highlight { color: var(--accent); font-weight: 600; }
+      
+      h2 { 
+        font-size: 1.8rem; 
+        margin-top: 3rem;
+        margin-bottom: 1.5rem; 
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      h2::before {
+        content: "";
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        background-color: var(--accent);
+      }
+      
+      .project-card { 
+        border-left: 4px solid var(--accent); 
+        padding: 1.5rem 2rem; 
+        margin-bottom: 1.5rem;
+        background: var(--card-bg);
+        border-radius: 0 8px 8px 0;
+      }
+      
+      .project-card h3 { 
+        margin-top: 0; 
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 1.2rem;
+        letter-spacing: 0.5px;
+      }
+
+      .status-badge {
+        display: inline-block;
+        background-color: rgba(16, 185, 129, 0.1);
+        color: var(--accent);
+        padding: 0.2rem 0.6rem;
+        border-radius: 4px;
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      
+      a { color: var(--accent); text-decoration: none; transition: all 0.2s ease; }
+      a:hover { color: var(--text-main); border-bottom: 1px solid var(--accent); }
     </style>
   </head>
   <body>
     <div class="container">
-      <header style="margin-bottom: 3rem; border-bottom: 1px solid #333; padding-bottom: 1rem;">
+      <header>
         <h1>Gashe Systems & Logistics LLC</h1>
-        <p>> Advanced R&D | Tactical Edge Computing | Logistics Infrastructure</p>
+        <p class="mission-statement">
+          We engineer technology for the entire planetary ecosystem. Traditional technological paradigms, designed exclusively for human utility, are fundamentally unsustainable. Our mission is to forge a <span class="highlight">symbiotic future</span> where advanced infrastructure and nature operate in seamless alignment. From bespoke hardware architectures to highly specialized software environments, every system we develop is handcrafted with a singular imperative: <span class="highlight">sustainable for us, by us.</span> We do not just build for humanity; we build for the Earth.
+        </p>
       </header>
 
       <main>
-        <section style="margin-bottom: 3rem;">
-          <h2>Active Operations</h2>
+        <section>
+          <h2>R&D Pipeline</h2>
+          <p style="margin-bottom: 2rem; color: var(--text-muted);">
+            Our catalog of proprietary technologies focuses on ecologically benign solutions. Upon the end of their operational lifecycle, our hardware architectures are engineered to discard safely—acting as environmental nutrition or degrading into completely harmless components.
+          </p>
           
           <div class="project-card">
-            <h3>Biodegradable Reconnaissance Mesh</h3>
-            <p>Developing a zero-trace, dual-use reconnaissance node capable of subterranean and structural tracking. Engineered utilizing a slap round munition variant for rapid deployment, integrating edge computing suites and EMP-hardened architectures.</p>
+            <h3>Bio-Assimilable Patriot Mesh C2 Suite</h3>
+            <div class="status-badge">STATUS: ACTIVE DEVELOPMENT</div>
+            <p>An overarching design framework for a fully biodegradable reconnaissance mesh. This deployable Command and Control (C2) network provides highly resilient, edge-computed tactical oversight while leaving zero ecological footprint post-operation.</p>
           </div>
 
           <div class="project-card">
-            <h3>Subsurface Acoustic Monitoring</h3>
-            <p>Proprietary architecture for advanced environmental and structural monitoring. Provisional patent pending.</p>
+            <h3>Civilian Defense Mantle ("Protest Poncho")</h3>
+            <div class="status-badge">STATUS: PROTOTYPING</div>
+            <p>A specialized, bio-assimilable defensive garment engineered to shield civilian populations from non-lethal Area Denial Weaponry. Incorporating advanced dispersive materials, it is designed to mitigate directed millimeter-wave energy from Active Denial Systems (ADS) and disrupt concentrated targeting from Long Range Acoustic Devices (LRAD).</p>
+          </div>
+
+          <div class="project-card">
+            <h3>Subsurface Acoustic Monitoring Architectures</h3>
+            <div class="status-badge">STATUS: PROVISIONAL PATENT PENDING</div>
+            <p>A proprietary system designed for advanced environmental and structural monitoring, seamlessly integrating into natural terrains without causing geological disruption.</p>
           </div>
         </section>
 
-        <section>
+        <section style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #334155;">
           <h2>Comms</h2>
-          <p>Direct inquiries regarding SBIR Phase 1 funding and technical partnerships:</p>
-          <p>> <a href="mailto:admin@gashe.tech">Initialize Secure Channel</a></p>
+          <p>Direct inquiries regarding technical partnerships, patent licensing, or SBIR Phase 1 funding:</p>
+          <p>&#8627; <a href="mailto:admin@gashe.tech">Initialize Secure Channel</a></p>
         </section>
       </main>
     </div>
